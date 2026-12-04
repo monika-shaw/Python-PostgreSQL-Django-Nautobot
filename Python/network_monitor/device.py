@@ -1,5 +1,4 @@
 class NetworkDevice:
-    def __init(self, name, ip):
+    def __init__(self, name, ip):
         self.name=name
         self.ip=ip
-        
